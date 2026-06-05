@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!--
+    TODO: Substitua todas as ocorrências de "https://www.jocrispimmegahair.com.br"
+    pelo domínio real antes do deploy na Vercel.
+  -->
+  <url>
+    <loc>https://www.jocrispimmegahair.com.br/</loc>
+    <lastmod>2026-06-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

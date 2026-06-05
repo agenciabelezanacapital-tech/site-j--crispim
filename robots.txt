@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap — TODO: atualize para o domínio real antes do deploy
+Sitemap: https://www.jocrispimmegahair.com.br/sitemap.xml
