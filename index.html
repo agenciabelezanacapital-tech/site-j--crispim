@@ -14,6 +14,24 @@
     gtag('config', 'AW-17907416280');
   </script>
 
+  <!-- Event snippet for CLIQUE WPP conversion -->
+  <script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-17907416280/jTLLCPPHyrkcENj59dpC',
+        'value': 1.0,
+        'currency': 'BRL',
+        'event_callback': callback
+    });
+    return false;
+  }
+  </script>
+
   <!-- =====================================================
        SEO — PRIMARY META TAGS
        ===================================================== -->
@@ -853,6 +871,15 @@
     // Dynamic footer year
     var el = document.getElementById('footer-year');
     if (el) el.textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Dispara conversão do Google Ads em todos os botões de WhatsApp -->
+  <script>
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(link) {
+      link.addEventListener('click', function() {
+        gtag_report_conversion();
+      });
+    });
   </script>
 
 </body>
