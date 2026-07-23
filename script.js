@@ -13,6 +13,30 @@
     }, { passive: true });
   }
 
+  /* --- Mobile menu toggle --- */
+  var menuToggle = document.querySelector('.header-menu-toggle');
+  var mobileNav = document.querySelector('.mobile-nav');
+
+  if (menuToggle && mobileNav) {
+    var closeMenu = function () {
+      mobileNav.classList.remove('open');
+      menuToggle.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Abrir menu');
+    };
+
+    menuToggle.addEventListener('click', function () {
+      var isOpen = mobileNav.classList.toggle('open');
+      menuToggle.classList.toggle('active', isOpen);
+      menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+    });
+
+    mobileNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+  }
+
   /* --- FAQ Accordion --- */
   var faqItems = document.querySelectorAll('.faq-item');
 
