@@ -75,6 +75,49 @@
        STYLESHEET
        ===================================================== -->
   <link rel="stylesheet" href="styles.css">
+  <style>
+
+/* Editorial redesign for Jô Crispim */
+:root{--cor-bg:#fbf7f1;--cor-bg-alt:#f3e9df;--cor-bg-suave:#e8dacd;--cor-titulo:#2a201e;--cor-corpo:#5b4b46;--cor-destaque:#352521;--cor-link:#352521;--cor-ouro:#87523f;--cor-cta-texto:#fffaf5;--font-body:'Jost',system-ui,sans-serif;--max-width:1180px;--header-height:70px;--radius:4px;--radius-lg:8px}
+body{line-height:1.58} p{line-height:1.58} section{scroll-margin-top:75px}
+h1,h2,h3,h4{font-weight:500;letter-spacing:-.026em;line-height:.99}
+h2{font-size:clamp(2.25rem,4.6vw,4.25rem)}h3{line-height:1.08}
+.site-header{background:#fbf7f1;border-color:#e8dacd}
+.header-wa-btn,.btn{letter-spacing:.025em;text-transform:none;border-radius:999px;font-size:.94rem}
+.btn:focus-visible,.header-wa-btn:focus-visible,.mobile-nav-link:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #a05a45;outline-offset:4px}
+.btn-dark:hover,.header-wa-btn:hover{background:#613b30;color:#fffaf5}
+.section-label{font-weight:600;letter-spacing:.17em}
+.hero{background:radial-gradient(ellipse at 85% 0%,#ebd5c4,transparent 52%),#f7efe6;padding:0;overflow:hidden}
+.hero-inner{display:grid;max-width:var(--max-width);margin:auto;grid-template-columns:minmax(0,1fr);align-items:center;gap:0;padding:0 22px}
+.hero-content{padding:38px 0 26px;order:0;width:100%;min-width:0}
+.hero h1{font-size:clamp(2.55rem,9.6vw,4.65rem);margin:0 0 16px;max-width:11ch;text-wrap:balance}
+.hero h1 em{display:block;font-weight:500;color:#87523f}
+.hero-sub{font-size:clamp(.99rem,2.4vw,1.13rem);max-width:41ch;margin:0}
+.hero-image-wrap{order:1;width:100%;max-width:100%;min-width:0;padding:0 0 32px;align-self:center}
+.hero-gallery{display:block;aspect-ratio:4/4.35;max-height:560px;min-height:0;padding:8px;border:1px solid #a970553b;border-radius:47% 47% 5px 5px;background:#f7efe780}
+.hero-gallery-main{width:100%;height:100%;border-radius:inherit;position:relative}
+.hero-gallery-main img{width:100%;height:100%;object-fit:cover;object-position:center 43%}
+.hero-gallery-side{display:none}
+.hero-badges{flex-direction:row;flex-wrap:wrap;gap:6px 12px;margin:14px 0 0}
+.hero-badge{padding:0;box-shadow:none;background:none;color:#5b4b46;border-radius:0;font-size:.81rem}
+.hero-badge-alt{display:none}.hero-badge-price{border-left:1px solid #d9c1ae;padding-left:11px}
+.hero-ctas{margin:20px 0 5px;gap:8px;flex-wrap:wrap}.hero-ctas .btn{padding:11px 18px;min-height:46px;width:auto}.hero-trust{display:none}
+.trust-bar{background:#f0e4d8;border-block:1px solid #e0cebe;padding:19px 0}.trust-item,.trust-item svg{color:#563b33}
+.gallery,.social-proof{background:var(--cor-bg)}.about,.faq{background:#f2e8de}
+.gallery,.social-proof,.about,.faq,.offer,.cta-final{padding-block:clamp(58px,8vw,116px)}
+.gallery-header{text-align:left;max-width:640px;margin:0 0 25px}.gallery-header .section-subtitle{margin:12px 0 0}
+.gallery-grid{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery-item{border-radius:5px}.gallery-item img{height:auto;aspect-ratio:4/5;object-fit:cover}
+.gallery-label{background:#fff8ed;color:#392824;box-shadow:none}
+.benefit-card,.testimonial-card,.faq-item{border:1px solid #e4d3c4;background:#fffaf5;box-shadow:none;border-radius:5px}
+.benefit-icon{background:none;color:#87523f}.benefit-card h3,.testimonial-card p{color:#392824}
+.about-image{border-radius:38% 38% 5px 5px;overflow:hidden}
+.offer,.site-footer{background:#352521}
+.offer-eyebrow,.offer-price-label,.offer-price-value{color:#f1cbb0}.offer .btn{background:#f1d5c1;color:#30201d}
+.cta-final{background:#f6eadf;border-top:1px solid #e8dacd}
+@media(min-width:720px){.hero-inner{grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);gap:clamp(28px,5vw,86px);padding:0 36px}.hero-content{padding:68px 0}.hero-image-wrap{padding:31px 0 39px}.hero-gallery{aspect-ratio:4/5}.hero h1{font-size:clamp(3rem,5.5vw,5.6rem)}.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade-in{transition:none}}
+  </style>
 
   <!-- =====================================================
        SCHEMA.ORG JSON-LD — HairSalon (LocalBusiness)
@@ -266,26 +309,14 @@
 
           <!-- H1 ÚNICO — palavra-chave principal + localização -->
           <h1>
-            Mega Hair Fita Adesiva Invisível 
+            Mega hair de fita <em>adesiva invisível.</em>
           </h1>
 
           <p class="hero-sub">
-            Trabalhamos exclusivamente com cabelo <strong>100% humano</strong>, de origem cuidadosamente selecionada no <strong>Sul do Brasil</strong>, aplicado pela técnica de <strong>fita adesiva invisível</strong>. Um resultado imperceptível, pensado para quem não abre mão de qualidade.
+            Cabelo 100% humano do Sul do Brasil. Comprimento e volume com um acabamento pensado para se misturar ao seu cabelo.
           </p>
 
-          <!-- Badges de prova social e posicionamento -->
-          <div class="hero-badges">
-            <span class="hero-badge" aria-label="5,0 estrelas com 108 avaliações no Google">
-              <span class="stars" aria-hidden="true">★★★★★</span>
-              <span>5,0 — 108 avaliações</span>
-            </span>
-            <span class="hero-badge hero-badge-alt">
-              100% Cabelo Humano · Origem Sul do Brasil
-            </span>
-            <span class="hero-badge hero-badge-price">
-              Investimento a partir de R$ 2.700
-            </span>
-          </div>
+
 
           <!-- CTAs -->
           <div class="hero-ctas">
@@ -304,6 +335,20 @@
             <a href="#faq" class="btn btn-outline">
               Conhecer o Método
             </a>
+          </div>
+
+          <!-- Badges de prova social e posicionamento -->
+          <div class="hero-badges">
+            <span class="hero-badge" aria-label="5,0 estrelas com 108 avaliações no Google">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>5,0 — 108 avaliações</span>
+            </span>
+            <span class="hero-badge hero-badge-alt">
+              100% Cabelo Humano · Origem Sul do Brasil
+            </span>
+            <span class="hero-badge hero-badge-price">
+              Investimento a partir de R$ 2.700
+            </span>
           </div>
 
           <p class="hero-trust">
@@ -354,6 +399,68 @@
     <!-- =================================================
          SEÇÃO 2 — PROVA SOCIAL / BENEFÍCIOS
          ================================================= -->
+    <section id="galeria" class="gallery" aria-label="Galeria de resultados — antes e depois do mega hair">
+
+      <div class="container">
+
+        <div class="gallery-header fade-in">
+          <span class="section-label">Resultados Reais</span>
+          <h2>O resultado, de perto.</h2>
+          <p class="section-subtitle">Cada resultado é único. Veja como o cabelo humano brasileiro e a fita adesiva invisível se traduzem em naturalidade.</p>
+        </div>
+
+        <!-- TODO: Substitua cada .img-placeholder por <img src="..." alt="..." loading="lazy"> -->
+        <div class="gallery-grid" role="list">
+
+          <figure class="gallery-item fade-in fade-in-delay-1" role="listitem">
+            <img src="images/loira-jo.avif" alt="Resultado de mega hair de cabelo humano, fita adesiva invisível — cabelo loiro, cliente da Jô Crispim Mega Hair no Tatuapé, São Paulo" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Resultado</figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-in fade-in-delay-2" role="listitem">
+            <img src="images/ruiva%20jo.avif" alt="Resultado de mega hair de cabelo humano, fita adesiva invisível — cabelo ruivo, cliente da Jô Crispim Mega Hair no Tatuapé, São Paulo" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Resultado</figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-in fade-in-delay-3" role="listitem">
+            <img src="images/antes-e-depois1.jpg" alt="Antes e depois mega hair de cabelo humano, fita adesiva invisível — transformação cabelo loiro iluminado, Jô Crispim Mega Hair Tatuapé" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Antes &amp; Depois</figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-in fade-in-delay-1" role="listitem">
+            <img src="images/antes-e-depois2.jpg" alt="Antes e depois mega hair de cabelo humano, fita adesiva invisível — transformação cabelo preto liso, Jô Crispim Mega Hair Tatuapé" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Antes &amp; Depois</figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-in fade-in-delay-2" role="listitem">
+            <img src="images/cabelopreto.jpg" alt="Resultado mega hair de cabelo humano, fita adesiva invisível — cabelo preto longo e liso, Jô Crispim Mega Hair Tatuapé SP" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Resultado</figcaption>
+          </figure>
+
+          <figure class="gallery-item fade-in fade-in-delay-3" role="listitem">
+            <img src="images/moreno%20iluminado.jpg" alt="Resultado mega hair de cabelo humano, fita adesiva invisível — cabelo moreno iluminado e ondulado, Jô Crispim Mega Hair Tatuapé SP" loading="lazy" width="600" height="600">
+            <figcaption class="gallery-label">Resultado</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="section-cta fade-in">
+          <a
+            href="https://wa.me/5511949884276?text=Ol%C3%A1.%20Tudo%20bem%3F%20Vim%20pelo%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os"
+            class="btn btn-dark"
+            target="_blank"
+            rel="noopener"
+            data-source="gallery"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Quero Este Resultado
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
     <section id="prova-social" class="social-proof" aria-label="Avaliações e diferenciais">
 
       <div class="container">
@@ -384,7 +491,7 @@
         </div>
 
         <!-- Benefits grid -->
-        <h2 class="text-center benefits-title fade-in">Por Que Cabelo Humano e Fita Adesiva Invisível?</h2>
+        <h2 class="text-center benefits-title fade-in">O que faz a fita ficar discreta.</h2>
 
         <div class="benefits-grid" role="list">
 
@@ -500,7 +607,7 @@
           <!-- Texto -->
           <div class="about-content fade-in fade-in-delay-1">
             <span class="section-label">Cabelo Humano & Fita Adesiva Invisível</span>
-            <h2>Por Que Escolher a Jô Crispim Mega Hair?</h2>
+            <h2>O cuidado por trás de cada aplicação.</h2>
 
             <p>A <strong>Jô Crispim Mega Hair</strong> é um estúdio especializado <strong>exclusivamente</strong> na técnica de fita adesiva invisível (tape-in), utilizando somente <strong>cabelo 100% humano</strong>, de origem cuidadosamente selecionada no <strong>Sul do Brasil</strong>.</p>
 
@@ -552,67 +659,7 @@
     <!-- =================================================
          SEÇÃO 4 — GALERIA / ANTES E DEPOIS
          ================================================= -->
-    <section id="galeria" class="gallery" aria-label="Galeria de resultados — antes e depois do mega hair">
-
-      <div class="container">
-
-        <div class="gallery-header fade-in">
-          <span class="section-label">Resultados Reais</span>
-          <h2>Transformações em Cabelo 100% Humano</h2>
-          <p class="section-subtitle">Cada resultado é único. Veja como o cabelo humano brasileiro e a fita adesiva invisível se traduzem em naturalidade.</p>
-        </div>
-
-        <!-- TODO: Substitua cada .img-placeholder por <img src="..." alt="..." loading="lazy"> -->
-        <div class="gallery-grid" role="list">
-
-          <figure class="gallery-item fade-in fade-in-delay-1" role="listitem">
-            <img src="images/loira-jo.avif" alt="Resultado de mega hair de cabelo humano, fita adesiva invisível — cabelo loiro, cliente da Jô Crispim Mega Hair no Tatuapé, São Paulo" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Resultado</figcaption>
-          </figure>
-
-          <figure class="gallery-item fade-in fade-in-delay-2" role="listitem">
-            <img src="images/ruiva%20jo.avif" alt="Resultado de mega hair de cabelo humano, fita adesiva invisível — cabelo ruivo, cliente da Jô Crispim Mega Hair no Tatuapé, São Paulo" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Resultado</figcaption>
-          </figure>
-
-          <figure class="gallery-item fade-in fade-in-delay-3" role="listitem">
-            <img src="images/antes-e-depois1.jpg" alt="Antes e depois mega hair de cabelo humano, fita adesiva invisível — transformação cabelo loiro iluminado, Jô Crispim Mega Hair Tatuapé" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Antes &amp; Depois</figcaption>
-          </figure>
-
-          <figure class="gallery-item fade-in fade-in-delay-1" role="listitem">
-            <img src="images/antes-e-depois2.jpg" alt="Antes e depois mega hair de cabelo humano, fita adesiva invisível — transformação cabelo preto liso, Jô Crispim Mega Hair Tatuapé" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Antes &amp; Depois</figcaption>
-          </figure>
-
-          <figure class="gallery-item fade-in fade-in-delay-2" role="listitem">
-            <img src="images/cabelopreto.jpg" alt="Resultado mega hair de cabelo humano, fita adesiva invisível — cabelo preto longo e liso, Jô Crispim Mega Hair Tatuapé SP" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Resultado</figcaption>
-          </figure>
-
-          <figure class="gallery-item fade-in fade-in-delay-3" role="listitem">
-            <img src="images/moreno%20iluminado.jpg" alt="Resultado mega hair de cabelo humano, fita adesiva invisível — cabelo moreno iluminado e ondulado, Jô Crispim Mega Hair Tatuapé SP" loading="lazy" width="600" height="600">
-            <figcaption class="gallery-label">Resultado</figcaption>
-          </figure>
-
-        </div>
-
-        <div class="section-cta fade-in">
-          <a
-            href="https://wa.me/5511949884276?text=Ol%C3%A1.%20Tudo%20bem%3F%20Vim%20pelo%20Google%20e%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os"
-            class="btn btn-dark"
-            target="_blank"
-            rel="noopener"
-            data-source="gallery"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Quero Este Resultado
-          </a>
-        </div>
-
-      </div>
-
-    </section>
+    
 
 
     <!-- =================================================
